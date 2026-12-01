@@ -1,10 +1,10 @@
 {
   "mcpServers": {
     "agy-autoresearch": {
-      "command": "sh",
+      "command": "bash",
       "args": [
-        "-c",
-        "exec bash \"${PLUGIN_ROOT:-.}/scripts/run-node.sh\" src/mcp/server.ts"
+        "./scripts/run-node.sh",
+        "src/mcp/server.ts"
       ],
       "tools": {
         "init_experiment": {

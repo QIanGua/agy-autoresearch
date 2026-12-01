@@ -25,13 +25,24 @@ Inspired by [davebcn87/pi-autoresearch](https://github.com/davebcn87/pi-autorese
 
 ### 1. Install the Plugin
 
+**Recommended (via Antigravity CLI):**
+
+```bash
+git clone https://github.com/QIanGua/agy-autoresearch.git
+agy plugin validate --strict ./agy-autoresearch
+agy plugin install ./agy-autoresearch
+agy plugin list
+```
+
+**Alternative (local dev symlink):**
+
 ```bash
 bash scripts/install-plugin.sh
 # or
 mise run install-plugin
 ```
 
-This symlinks `agy-autoresearch` into `~/.gemini/config/plugins/agy-autoresearch` so Antigravity discovers its MCP tools, lifecycle hooks, skills, and rules globally.
+This installs `agy-autoresearch` into `~/.gemini/config/plugins/agy-autoresearch` so Antigravity CLI and Antigravity App discover its MCP tools, lifecycle hooks, skills, and rules globally.
 
 You can also register it per-workspace via `.agents/plugins.json` or `.agents/plugins/agy-autoresearch`.
 

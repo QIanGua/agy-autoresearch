@@ -1,7 +1,0 @@
-{
-  "name": "agy-autoresearch",
-  "version": "1.0.0",
-  "description": "Autonomous experiment loop for Google Antigravity — try an idea, benchmark it, keep improvements, revert regressions, repeat.",
-  "author": "agy-autoresearch",
-  "repository": "https://github.com/QIanGua/agy-autoresearch"
-}

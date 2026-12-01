@@ -7,7 +7,7 @@ description = "Run full verification suite (tests + manifest/hook JSON validatio
 run = """
 node -e '
 const fs = require("node:fs");
-for (const f of ["package.json", "plugin.json", ".antigravity-plugin/plugin.json", "mcp_config.json", "hooks.json"]) {
+for (const f of ["package.json", ".antigravity-plugin/plugin.json", "mcp_config.json", "hooks.json"]) {
   JSON.parse(fs.readFileSync(f, "utf8"));
   console.log("OK:", f);
 }

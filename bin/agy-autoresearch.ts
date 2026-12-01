@@ -57,7 +57,6 @@ async function runDoctor(cwd: string): Promise<number> {
   check("Node.js", major > 22 || (major === 22 && minor >= 18), `v${process.versions.node}`);
 
   for (const rel of [
-    "plugin.json",
     ".antigravity-plugin/plugin.json",
     "mcp_config.json",
     "hooks.json",
