@@ -1,0 +1,31 @@
+{
+  "mcpServers": {
+    "agy-autoresearch": {
+      "command": "sh",
+      "args": [
+        "-c",
+        "exec bash \"${PLUGIN_ROOT:-.}/scripts/run-node.sh\" src/mcp/server.ts"
+      ],
+      "tools": {
+        "init_experiment": {
+          "eager": true
+        },
+        "run_experiment": {
+          "eager": true
+        },
+        "autoresearch_status": {
+          "eager": true
+        },
+        "autoresearch_control": {
+          "eager": true
+        },
+        "autoresearch_export": {
+          "eager": false
+        },
+        "autoresearch_summary": {
+          "eager": false
+        }
+      }
+    }
+  }
+}

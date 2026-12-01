@@ -1,0 +1,20 @@
+[tasks.test]
+description = "Run all automated unit and integration tests"
+run = "node --test tests/*.test.ts"
+
+[tasks.check]
+description = "Run full verification suite (tests + manifest/hook JSON validation)"
+run = """
+node -e '
+const fs = require("node:fs");
+for (const f of ["package.json", "plugin.json", ".antigravity-plugin/plugin.json", "mcp_config.json", "hooks.json"]) {
+  JSON.parse(fs.readFileSync(f, "utf8"));
+  console.log("OK:", f);
+}
+'
+node --test tests/*.test.ts
+"""
+
+[tasks.install-plugin]
+description = "Install agy-autoresearch into ~/.gemini/config/plugins/agy-autoresearch"
+run = "bash scripts/install-plugin.sh"
